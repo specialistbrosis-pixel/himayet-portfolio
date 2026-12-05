@@ -1,4 +1,4 @@
-/* Md Himayet — accessible portfolio interactions */
+/* Md Himayet Gani — accessible portfolio interactions */
 (() => {
   const menuToggle = document.getElementById("menuToggle");
   const primaryNav = document.getElementById("primaryNav");
@@ -40,7 +40,7 @@
   // Add scroll reveals progressively; content remains visible if the API is unavailable.
   const revealTargets = document.querySelectorAll(
     ".hero-copy, .hero-art, .section-heading, .about-note, .about-text, " +
-    ".project-card, .interest-card, .learning-intro, .learning-row, .contact-panel"
+    ".project-card, .interest-card, .approach-card, .experience-card, .learning-intro, .learning-row, .contact-panel"
   );
 
   revealTargets.forEach((element, index) => {
