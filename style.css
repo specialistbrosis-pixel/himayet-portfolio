@@ -554,3 +554,146 @@ h1 { max-width:760px; font-size:clamp(3.2rem,6.3vw,6rem); line-height:1.02; lett
   .learning-row { align-items:flex-start; } .learning-state { max-width:48%; }
 }
 @media (prefers-reduced-motion:reduce) { .hero-robot { animation:none !important; } }
+
+
+/* 2026 refinement — full-name identity, contrast, rhythm and responsive polish */
+:root {
+  --accent: #d2f3a6;
+  --accent-soft: rgba(210, 243, 166, .12);
+  --line: rgba(210, 231, 211, .15);
+  --content-width: 1220px;
+}
+html { scroll-padding-top: calc(var(--header-height) + 22px); }
+body { overflow-x: clip; }
+.site-header {
+  background: rgba(6, 17, 13, .88);
+  border-bottom-color: rgba(210, 243, 166, .15);
+  box-shadow: 0 10px 34px rgba(0, 0, 0, .18);
+}
+.brand { gap: 11px; }
+.brand-mark {
+  width: 42px; height: 42px; border-radius: 10px;
+  font-family: var(--sans); font-size: .68rem; font-weight: 850;
+  letter-spacing: -.065em;
+  border-color: rgba(210, 243, 166, .62);
+  background: linear-gradient(145deg, rgba(210,243,166,.16), rgba(210,243,166,.025));
+}
+.brand-copy strong { font-size: .74rem; letter-spacing: .105em; }
+.brand-copy small { letter-spacing: .16em; }
+.brand:hover .brand-mark {
+  border-color: var(--accent);
+  box-shadow: 0 0 25px rgba(210,243,166,.13), inset 0 0 15px rgba(210,243,166,.08);
+}
+.nav-menu { gap: clamp(15px, 2.5vw, 30px); }
+.nav-menu a[aria-current="location"] { color: var(--accent); }
+.nav-menu a:not(.nav-contact):focus-visible { color: var(--accent); }
+.hero {
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 78% 35%, rgba(108,165,118,.19), transparent 42%),
+    radial-gradient(ellipse at 12% 8%, rgba(210,243,166,.055), transparent 35%),
+    linear-gradient(180deg, #0b1d16 0%, var(--bg) 100%);
+}
+.hero-copy { position: relative; z-index: 2; }
+.eyebrow { color: #d4efa9; }
+h1 { max-width: 790px; font-weight: 790; letter-spacing: -.082em; }
+h1 em { text-shadow: 0 0 35px rgba(210,243,166,.11); }
+.hero-lead { color: #cbd9ce; }
+.hero-lead strong { color: var(--accent); }
+.hero-support { color: #9eb2a4; }
+.hero-visual-frame {
+  border-color: rgba(210,243,166,.17);
+  background:
+    linear-gradient(rgba(195,226,199,.052) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(195,226,199,.052) 1px, transparent 1px),
+    radial-gradient(ellipse at 52% 44%, rgba(89,139,100,.22), transparent 62%),
+    rgba(8,25,17,.66);
+  box-shadow: inset 0 0 55px rgba(0,0,0,.22), 0 32px 80px rgba(0,0,0,.22);
+}
+.hero-robot { filter: drop-shadow(0 24px 42px rgba(0,0,0,.27)); }
+.portfolio-strip { border-color: rgba(210,243,166,.16); }
+.strip-value { color: var(--accent); }
+.section-heading h2, .learning-intro h2 { letter-spacing: -.072em; }
+.section-intro { color: #b9cbbd; }
+.about-note, .project-card, .interest-card, .approach-card, .experience-card, .contact-panel {
+  box-shadow: 0 18px 55px rgba(0,0,0,.14);
+}
+.about-note { border-color: rgba(210,243,166,.17); }
+.project-grid { align-items: stretch; }
+.project-card {
+  border-color: rgba(210,231,211,.16);
+  background: linear-gradient(155deg, rgba(19,41,30,.99), rgba(8,24,17,.99));
+  transition: transform .28s ease, border-color .28s ease, box-shadow .28s ease;
+}
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(210,243,166,.42);
+  box-shadow: 0 24px 60px rgba(0,0,0,.23);
+}
+.project-visual { border-bottom-color: rgba(210,231,211,.14); }
+.project-content h3 { letter-spacing: -.035em; }
+.project-record { border-top-color: rgba(210,231,211,.15); }
+.project-record dd { color: #d0ddd2; }
+.project-tags span, .experience-tags span { border-color: rgba(210,231,211,.18); }
+.approach-card, .experience-card {
+  border-color: rgba(210,231,211,.15);
+  background: linear-gradient(155deg, rgba(20,44,31,.9), rgba(8,24,17,.86));
+  transition: transform .25s ease, border-color .25s ease, background .25s ease;
+}
+.approach-card:hover, .experience-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(210,243,166,.34);
+}
+.interest-card {
+  border-color: rgba(210,231,211,.15);
+  background: linear-gradient(145deg, rgba(24,48,40,.95), rgba(9,26,19,.91));
+}
+.learning-row { border-bottom-color: rgba(210,231,211,.15); }
+.learning-name { color: #edf4ec; }
+.learning-state { color: #b8cbb9; }
+.contact-panel {
+  border-color: rgba(210,243,166,.28);
+  background:
+    radial-gradient(circle at 83% 48%, rgba(210,243,166,.12), transparent 25rem),
+    linear-gradient(120deg, #19392b, #10271d 65%, #1a3425);
+}
+.button { border-radius: 9px; }
+.button-primary, .nav-contact { background: var(--accent); }
+.button-primary:hover, .nav-contact:hover { background: #e0ffc0; }
+.button-quiet:hover, .button-outline:hover { background: rgba(210,243,166,.055); }
+.site-footer { border-top-color: rgba(210,231,211,.16); }
+.footer-brand { color: #d8e4d9; }
+.back-to-top { color: var(--accent); }
+::selection { background: var(--accent); color: #10211b; }
+:focus-visible { outline-color: var(--accent); outline-offset: 4px; }
+
+@media (max-width: 1020px) {
+  .nav-menu { gap: 15px; font-size: .77rem; }
+  .brand-copy strong { font-size: .69rem; }
+}
+@media (max-width: 720px) {
+  .brand-mark { width: 39px; height: 39px; font-size: .64rem; }
+  .brand-copy strong { font-size: .64rem; letter-spacing: .075em; }
+  .brand-copy small { font-size: .47rem; letter-spacing: .12em; }
+  .header-inner { gap: 12px; }
+  .hero { padding-top: 58px; }
+  h1 { letter-spacing: -.075em; }
+  .hero-visual-frame { border-radius: 18px; }
+  .portfolio-strip-grid > div { padding-inline: 13px; }
+  .section-heading { gap: 13px; }
+  .project-card:hover, .approach-card:hover, .experience-card:hover { transform: none; }
+  .contact-panel { border-radius: 16px; }
+}
+@media (max-width: 360px) {
+  .brand-copy strong { font-size: .58rem; letter-spacing: .055em; }
+  .brand-copy small { font-size: .43rem; }
+  .brand-mark { width: 36px; height: 36px; }
+  .header-inner { gap: 8px; }
+}
+@media (hover: none) {
+  .project-card:hover, .approach-card:hover, .experience-card:hover, .interest-card:hover { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-robot, .project-visual svg, .availability-dot, .art-grid,
+  .art-label-top, .art-label-bottom, .contact-orbit { animation: none !important; }
+}
