@@ -1,4 +1,4 @@
-# Md Himayet — Engineering Portfolio
+# Md Himayet Gani — Engineering Portfolio
 
 **Live site:** https://specialistbrosis-pixel.github.io/himayet-portfolio/  
 **Repository:** https://github.com/specialistbrosis-pixel/himayet-portfolio
@@ -51,4 +51,4 @@ The GitHub Actions workflow in .github/workflows/deploy.yml publishes the portfo
 
 ---
 
-Maintained by Md Himayet.
+Maintained by Md Himayet Gani.
