@@ -52,7 +52,7 @@
         <span></span><span></span>
       </button>
       <nav class="nav-menu" id="primaryNav" aria-label="Main navigation">
-        <a href="#about">Profile</a><a href="#projects">Projects</a><a href="#approach">Method</a><a href="#experience">Experience</a><a href="#learning">Learning</a>
+        <a href="#about">Profile</a><a href="#projects">Projects</a><a href="#approach">Method</a><a href="#interests">Focus</a><a href="#experience">Experience</a><a href="#learning">Learning</a>
         <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
@@ -62,13 +62,13 @@
     <section class="hero section-shell" id="home">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-line"></span> Engineering systems <span class="eyebrow-dot">/</span> Robotics &amp; automation <span class="eyebrow-dot">/</span> Bangladesh</div>
+          <div class="eyebrow"><span class="eyebrow-line"></span><span>Engineering systems</span><span class="eyebrow-dot">/</span><span>Robotics &amp; automation</span><span class="eyebrow-dot">/</span><span>Bangladesh</span></div>
           <h1>Mechanics.<br>Intelligence.<br><em>Energy in motion.</em></h1>
-          <p class="hero-lead">I’m <strong>Md Himayet Gani</strong> — an HSC science student building a strong foundation in mechanical engineering, robotics, mechatronics, and industrial automation.</p>
-          <p class="hero-support">From a Green Hydrogen college project to mechanical and energy experiments, this portfolio records what I built, learned, and still need to test.</p>
+          <p class="hero-lead">I’m <strong>Md Himayet Gani</strong>, an HSC science student exploring how mechanical systems, robotics, and intelligent automation work together.</p>
+          <p class="hero-support">A documented record of student projects, technical curiosity, and the engineering foundations I am building — with completed work and current learning kept clearly separate.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#projects">Explore the project record <span aria-hidden="true">↘</span></a>
-            <a class="button button-quiet" href="#approach">Engineering approach <span aria-hidden="true">↗</span></a>
+            <a class="button button-primary" href="#projects">Explore selected projects <span aria-hidden="true">↘</span></a>
+            <a class="button button-quiet" href="#approach">My engineering method <span aria-hidden="true">↗</span></a>
           </div>
           <div class="hero-footnote"><span class="availability-dot" aria-hidden="true"></span> HSC 2027 · Science · Engineering pathway</div>
         </div>
@@ -148,8 +148,23 @@
           <div><p class="section-index">02 / THE PROJECT RECORD</p><h2>Proof of work.<br>Room to improve.</h2></div>
           <p class="section-intro">Five student projects and explorations, presented with clear roles, technical context, and honest evidence boundaries. No invented performance claims.</p>
         </div>
+        <div class="project-tools" aria-label="Find a project">
+          <div class="project-filters" role="group" aria-label="Filter projects">
+            <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">All projects <span>05</span></button>
+            <button class="filter-chip" type="button" data-filter="mechanical" aria-pressed="false">Mechanical</button>
+            <button class="filter-chip" type="button" data-filter="energy" aria-pressed="false">Energy</button>
+            <button class="filter-chip" type="button" data-filter="physics" aria-pressed="false">Physics</button>
+          </div>
+          <label class="project-search">
+            <span class="sr-only">Search projects</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+            <input id="projectSearch" type="search" placeholder="Search the project record" autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+        </div>
+        <p class="project-count" id="projectCount" aria-live="polite">Showing all 5 projects</p>
         <div class="project-grid">
-          <article class="project-card">
+          <article class="project-card" data-category="energy">
             <div class="project-visual visual-hydrogen"><span class="visual-label">ENERGY SYSTEMS / 01</span>
               <svg viewBox="0 0 320 150" role="img" aria-label="Conceptual renewable electricity to hydrogen pathway">
                 <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -166,10 +181,18 @@
               <p>A student project exploring green hydrogen and its potential role in cleaner energy systems. It introduced me to renewable electricity, electrolysis, hydrogen as an energy carrier, and the engineering questions behind practical energy use.</p>
               <dl class="project-record"><div><dt>Technical lens</dt><dd>Renewable energy · Electrolysis · Energy systems</dd></div><div><dt>Record</dt><dd>2nd place in a college project competition</dd></div></dl>
               <div class="project-tags"><span>Clean energy</span><span>Research &amp; presentation</span></div>
+              <details class="project-details">
+                <summary>Open project notes <span aria-hidden="true">＋</span></summary>
+                <div class="project-detail-body">
+                  <p><strong>What it explored</strong> — renewable electricity, electrolysis, and hydrogen as an energy carrier.</p>
+                  <p><strong>Documented outcome</strong> — second place in a college project competition.</p>
+                  <p><strong>Evidence standard</strong> — no unrecorded efficiency or production figures are claimed.</p>
+                </div>
+              </details>
             </div>
           </article>
 
-          <article class="project-card">
+          <article class="project-card" data-category="physics">
             <div class="project-visual visual-tesla"><span class="visual-label">ELECTROMAGNETISM / 02</span>
               <svg viewBox="0 0 320 150" role="img" aria-label="Abstract electromagnetic field and coil illustration">
                 <g fill="none" stroke="currentColor" stroke-linecap="round"><circle cx="160" cy="68" r="48" stroke-width="1.5" stroke-dasharray="3 7"/><circle cx="160" cy="68" r="31" stroke-width="2"/><circle cx="160" cy="68" r="14" stroke-width="3"/><path d="M160 18v100M110 68h100" stroke-width="1.4" opacity=".7"/><path d="M226 35q18 14 0 28t0 28M94 35q-18 14 0 28t0 28" stroke-width="2"/><path d="M232 105h34m-17-9v18M54 105h34m-17-9v18" stroke-width="1.5"/></g>
@@ -181,10 +204,18 @@
               <p>A school team project that introduced me to electromagnetism and the coordination required around a technical build. My contribution was in a <strong>system-management role</strong>; I present it as a teamwork and learning record, not as a set of construction instructions.</p>
               <dl class="project-record"><div><dt>Contribution</dt><dd>System management within the student team</dd></div><div><dt>Learning</dt><dd>Electromagnetism · Coordination · Teamwork</dd></div></dl>
               <div class="project-tags"><span>Physics</span><span>Team coordination</span></div>
+              <details class="project-details">
+                <summary>Open project notes <span aria-hidden="true">＋</span></summary>
+                <div class="project-detail-body">
+                  <p><strong>My contribution</strong> — system management within the school project team.</p>
+                  <p><strong>Learning focus</strong> — electromagnetism, planning, and coordinating a technical team effort.</p>
+                  <p><strong>Scope</strong> — a learning and teamwork record, not a construction guide.</p>
+                </div>
+              </details>
             </div>
           </article>
 
-          <article class="project-card">
+          <article class="project-card" data-category="mechanical">
             <div class="project-visual visual-linkage"><span class="visual-label">MECHANICAL MOTION / 03</span>
               <svg viewBox="0 0 320 150" role="img" aria-label="Simplified linkage with pivots and connecting members">
                 <g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M48 104 96 34 222 42 272 104"/><path d="M48 104h224" stroke-width="1.3" stroke-dasharray="4 6" opacity=".6"/><path d="M96 34 145 104" stroke-width="1.5" opacity=".6"/></g>
@@ -198,10 +229,18 @@
               <p>An exploration of how connected links and pivot points produce constrained movement. This project helped me connect mechanical intuition with introductory CAD concepts and early Python-based learning.</p>
               <dl class="project-record"><div><dt>Technical lens</dt><dd>Mechanisms · Kinematics · Link geometry</dd></div><div><dt>Next evidence to add</dt><dd>A dimensioned model and motion study</dd></div></dl>
               <div class="project-tags"><span>Mechanisms</span><span>CAD concepts</span><span>Python</span></div>
+              <details class="project-details">
+                <summary>Open project notes <span aria-hidden="true">＋</span></summary>
+                <div class="project-detail-body">
+                  <p><strong>Study focus</strong> — how links and pivots constrain movement in a mechanism.</p>
+                  <p><strong>Current stage</strong> — concept exploration connected to early CAD and Python learning.</p>
+                  <p><strong>Next documentation step</strong> — add a dimensioned model and a motion study when available.</p>
+                </div>
+              </details>
             </div>
           </article>
 
-          <article class="project-card">
+          <article class="project-card" data-category="energy">
             <div class="project-visual visual-thermal"><span class="visual-label">THERMAL ENERGY / 04</span>
               <svg viewBox="0 0 320 150" role="img" aria-label="Conceptual hot water, ice, and motor experiment">
                 <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -217,10 +256,18 @@
               <p>A small setup using hot water, ice, and a motor to explore temperature differences, heat transfer, and the relationship between thermal energy and motion.</p>
               <dl class="project-record"><div><dt>Technical lens</dt><dd>Heat transfer · Energy conversion</dd></div><div><dt>Data status</dt><dd>Output and efficiency were not measured or recorded</dd></div></dl>
               <div class="project-tags"><span>Experimentation</span><span>Thermal systems</span></div>
+              <details class="project-details">
+                <summary>Open experiment notes <span aria-hidden="true">＋</span></summary>
+                <div class="project-detail-body">
+                  <p><strong>Question explored</strong> — how a temperature difference and heat transfer relate to motion.</p>
+                  <p><strong>Setup described</strong> — hot water, ice, and a small motor.</p>
+                  <p><strong>Data limitation</strong> — output and efficiency were not measured or recorded.</p>
+                </div>
+              </details>
             </div>
           </article>
 
-          <article class="project-card">
+          <article class="project-card" data-category="energy mechanical">
             <div class="project-visual visual-footstep"><span class="visual-label">ENERGY CONVERSION / 05</span>
               <svg viewBox="0 0 320 150" role="img" aria-label="Conceptual footstep input and electricity conversion illustration">
                 <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -236,6 +283,14 @@
               <p>A project built around converting a stepping action into an electrical output. I built and sold the project, gaining an early experience of turning an idea into a tangible product.</p>
               <dl class="project-record"><div><dt>Technical lens</dt><dd>Mechanical input · Energy conversion</dd></div><div><dt>Data status</dt><dd>Electrical output and performance figures are not published</dd></div></dl>
               <div class="project-tags"><span>Prototype mindset</span><span>Product initiative</span></div>
+              <details class="project-details">
+                <summary>Open project notes <span aria-hidden="true">＋</span></summary>
+                <div class="project-detail-body">
+                  <p><strong>Project record</strong> — a step-input electricity converter that I built and sold.</p>
+                  <p><strong>What it represents</strong> — an early experience of turning a technical idea into a tangible product.</p>
+                  <p><strong>Data limitation</strong> — electrical output and performance figures are not published.</p>
+                </div>
+              </details>
             </div>
           </article>
         </div>
@@ -326,7 +381,13 @@
               <a class="button button-primary" href="mailto:mdhimayet49@gmail.com">Email me <span aria-hidden="true">↗</span></a>
               <a class="button button-outline" href="https://github.com/specialistbrosis-pixel" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
             </div>
-            <p class="contact-email">mdhimayet49@gmail.com</p>
+            <div class="contact-email-row">
+              <p class="contact-email">mdhimayet49@gmail.com</p>
+              <button class="copy-email" id="copyEmail" type="button" data-email="mdhimayet49@gmail.com">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"></path></svg>
+                <span>Copy email</span>
+              </button>
+            </div>
           </div>
         </div>
       </div>
@@ -337,7 +398,7 @@
     <div class="container footer-inner">
       <a class="footer-brand" href="#home">MHG <span>·</span> ENGINEERING SYSTEMS</a>
       <span class="footer-note">A transparent record of learning, projects, and progress.</span>
-      <a class="back-to-top" href="#home">Back to top ↑</a>
+      <div class="footer-links"><a href="https://github.com/specialistbrosis-pixel" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://github.com/specialistbrosis-pixel/himayet-portfolio" target="_blank" rel="noopener noreferrer">Source code ↗</a><a class="back-to-top" href="#home">Back to top ↑</a></div>
       <span class="copyright">© <span id="currentYear">2026</span> Md Himayet Gani</span>
     </div>
   </footer>
