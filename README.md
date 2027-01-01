@@ -1,5 +1,5 @@
-# MD HIMAYET GANI
-### MECHANICAL SYSTEMS · ROBOTICS · MECHATRONICS · INDUSTRIAL AUTOMATION
+# MD HIMAYET GANI — ENGINEERING PORTFOLIO
+### STUDENT ENGINEERING · MECHANICAL SYSTEMS · ROBOTICS · MECHATRONICS · INDUSTRIAL AUTOMATION
 
 <p align="left">
   <a href="https://specialistbrosis-pixel.github.io/himayet-portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE-d7f5a7?style=for-the-badge&labelColor=08120d" alt="Live portfolio"></a>
@@ -84,6 +84,6 @@ Semantic HTML, responsive CSS, vanilla JavaScript, original inline SVG illustrat
 
 ---
 
-<sub>Student portfolio · Bangladesh · Updated December 2026</sub>
+<sub>Student portfolio · Bangladesh · Updated January 2027</sub>
 
 **Evidence standard:** measurements, efficiency values, credentials, and outcomes are included only when they are real and can be explained. Learning interests are not presented as professional expertise.
