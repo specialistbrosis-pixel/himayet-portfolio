@@ -1,6 +1,6 @@
 /* Interactive six-axis robotic manipulator — Three.js
    Drag / touch to orbit, pinch / wheel to zoom, and use joint controls to pose the arm. */
-import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js";
+import * as THREE from "three";
 import { OrbitControls } from "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js";
 
 (() => {
