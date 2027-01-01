@@ -874,3 +874,6 @@ body {
   :root { color-scheme: light; }
   body { color:#111; background:#fff; }
 }
+
+/* Monochrome palette consistency pass. */
+:root { --accent: #dedede; }
