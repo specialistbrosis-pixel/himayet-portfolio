@@ -692,3 +692,6 @@ body {
 @media print {
   :root { color-scheme:light; }
 }
+
+/* Keep the hero mechanism shadow within the cool navy palette. */
+.hero-robot { filter: drop-shadow(0 22px 38px rgba(23,39,68,.38)); }
