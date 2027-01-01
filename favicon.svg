@@ -1,14 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#202324"/><stop offset=".58" stop-color="#101314"/><stop offset="1" stop-color="#080a0b"/>
-    </linearGradient>
-    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#f0e8d9"/><stop offset=".46" stop-color="#c5a77a"/><stop offset="1" stop-color="#81745f"/>
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="13" fill="url(#bg)"/>
-  <rect x="2.5" y="2.5" width="59" height="59" rx="10.5" fill="none" stroke="url(#metal)" stroke-width="1.4"/>
-  <path d="M10 45V19h5l7 11 7-11h5v26h-6V29l-6 9-6-9v16z" fill="#f2f0eb"/>
-  <path d="M43 24c2-5 13-6 14 1 .5 4-2 6-6 8l-4 3c-3 2-4 4-4 7v2h15" fill="none" stroke="url(#metal)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<defs>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#e7eee6"/></linearGradient>
+  <linearGradient id="sage" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5d8067"/><stop offset="1" stop-color="#344f3c"/></linearGradient>
+</defs>
+<rect width="64" height="64" rx="13" fill="url(#paper)"/>
+<rect x="2.5" y="2.5" width="59" height="59" rx="10.5" fill="none" stroke="url(#sage)" stroke-opacity=".65" stroke-width="1.4"/>
+<path d="M10 45V19h5l7 11 7-11h5v26h-6V29l-6 9-6-9v16z" fill="#26382b"/>
+<path d="M43 24c2-5 13-6 14 1 .5 4-2 6-6 8l-4 3c-3 2-4 4-4 7v2h15" fill="none" stroke="url(#sage)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
