@@ -1079,7 +1079,7 @@ h1 em {
     linear-gradient(145deg,#f1f4ef,#e6ece5);
 }
 .robot-grid {
-  position:absolute; inset:0; z-index:-1; opacity:.45;
+  position:absolute; inset:0; z-index:0; opacity:.45; pointer-events:none;
   background-image:
     linear-gradient(rgba(77,104,81,.09) 1px,transparent 1px),
     linear-gradient(90deg,rgba(77,104,81,.09) 1px,transparent 1px);
@@ -1088,7 +1088,7 @@ h1 em {
 }
 #robotCanvas {
   display:block; width:100%; height:100%; position:relative; z-index:1;
-  cursor:grab; touch-action:pan-y; outline:none;
+  cursor:grab; touch-action:none; outline:none;
 }
 #robotCanvas:active { cursor:grabbing; }
 .robot-hud {
