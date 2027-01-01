@@ -1,32 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
 <defs>
-  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090a0b"/><stop offset=".55" stop-color="#15191a"/><stop offset="1" stop-color="#080a0b"/></linearGradient>
-  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2eee5"/><stop offset=".36" stop-color="#a9aaa5"/><stop offset=".64" stop-color="#c5a77a"/><stop offset="1" stop-color="#565c5b"/></linearGradient>
-  <radialGradient id="glow"><stop stop-color="#c5a77a" stop-opacity=".20"/><stop offset="1" stop-color="#c5a77a" stop-opacity="0"/></radialGradient>
-  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#d9d1c4" stroke-opacity=".075"/></pattern>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7f8f4"/><stop offset="1" stop-color="#e6ece5"/></linearGradient>
+  <linearGradient id="alloy" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e5e9e4"/><stop offset=".35" stop-color="#77837a"/><stop offset=".63" stop-color="#bac5bc"/><stop offset="1" stop-color="#53635a"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#58725e" stroke-opacity=".09"/></pattern>
+  <radialGradient id="wash"><stop stop-color="#b9ccb9" stop-opacity=".38"/><stop offset="1" stop-color="#b9ccb9" stop-opacity="0"/></radialGradient>
 </defs>
-<rect width="1200" height="630" fill="url(#background)"/>
-<rect width="1200" height="630" fill="url(#grid)"/>
-<ellipse cx="940" cy="315" rx="340" ry="320" fill="url(#glow)"/>
-<g transform="translate(930 315)" fill="none">
-  <circle r="230" stroke="url(#metal)" stroke-width="8" opacity=".9" transform="rotate(-24) scale(1 .69)"/>
-  <circle r="190" stroke="#b9b8b1" stroke-width="7" opacity=".76" transform="rotate(49) scale(1 .74)"/>
-  <circle r="150" stroke="url(#metal)" stroke-width="6" opacity=".85" transform="rotate(-38) scale(.72 1)"/>
-  <circle r="90" stroke="#817f78" stroke-width="24" opacity=".9"/>
-  <circle r="45" fill="#111516" stroke="#d0b58c" stroke-width="7"/>
-  <circle r="13" fill="#c5a77a" stroke="#f0e8d9" stroke-width="3"/>
-  <path d="M0-250V250M-250 0H250" stroke="#d9d1c4" stroke-opacity=".15" stroke-dasharray="4 12"/>
-  <circle r="270" stroke="#c5a77a" stroke-opacity=".18" stroke-width="1"/>
-  <circle r="295" stroke="#d9d1c4" stroke-opacity=".08" stroke-width="1" stroke-dasharray="3 11"/>
+<rect width="1200" height="630" fill="url(#paper)"/><rect width="1200" height="630" fill="url(#grid)"/>
+<ellipse cx="930" cy="325" rx="330" ry="315" fill="url(#wash)"/>
+<g transform="translate(920 540)" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="0" cy="0" rx="150" ry="23" fill="#8d9a8d" opacity=".17"/>
+  <path d="M-112 -15h224l-18 -48h-188z" fill="#44534a" stroke="#33453a" stroke-width="5"/>
+  <path d="M-83 -63h166v-45h-166z" fill="url(#alloy)" stroke="#53665a" stroke-width="5"/>
+  <path d="M-44 -108l-28-160 67-40 74 145 0 55z" fill="url(#alloy)" stroke="#53665a" stroke-width="8"/>
+  <path d="M-12 -288l76 -31 76 142 -73 42z" fill="url(#alloy)" stroke="#53665a" stroke-width="8"/>
+  <path d="M58 -322l66 -26 49 88 -66 34z" fill="#dfe5df" stroke="#526359" stroke-width="7"/>
+  <path d="M111 -351l45 -20 38 56 -40 26z" fill="#6c8a72" stroke="#415b48" stroke-width="6"/>
+  <path d="M158 -367l49-10 30 37 -39 33z" fill="#c8d0c8" stroke="#53665a" stroke-width="6"/>
+  <g fill="#506b55" stroke="#344c39" stroke-width="4">
+    <circle cx="0" cy="-111" r="38"/><circle cx="0" cy="-279" r="35"/><circle cx="92" cy="-325" r="25"/>
+  </g>
+  <g fill="#e8ede8" stroke="#526359" stroke-width="4">
+    <circle cx="0" cy="-111" r="16"/><circle cx="0" cy="-279" r="14"/><circle cx="92" cy="-325" r="10"/>
+  </g>
+  <path d="M214 -341l39 -13m-31 30 42 2" fill="none" stroke="#53665a" stroke-width="10"/>
+  <g fill="none" stroke="#53665a" stroke-opacity=".35" stroke-width="2"><circle cx="0" cy="-150" r="62"/><circle cx="0" cy="-279" r="55"/></g>
 </g>
-<g transform="translate(90 108)">
-  <rect x="0" y="0" width="58" height="58" rx="9" fill="#111415" stroke="#c5a77a" stroke-opacity=".8"/>
-  <text x="29" y="38" fill="#eee9df" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700">MH</text>
-  <text x="0" y="126" fill="#c5a77a" font-family="monospace" font-size="16" letter-spacing="4">ENGINEERING PORTFOLIO / 2027</text>
-  <text x="0" y="226" fill="#f2f0eb" font-family="Arial,sans-serif" font-size="58" font-weight="700" letter-spacing="-2">Md Himayet Gani</text>
-  <text x="0" y="286" fill="#d4d0c7" font-family="Arial,sans-serif" font-size="29">Mechanical Systems</text>
-  <text x="0" y="330" fill="#b6b4ad" font-family="Arial,sans-serif" font-size="27">Robotics · Mechatronics · Automation</text>
-  <path d="M0 376H500" stroke="#c5a77a" stroke-opacity=".72" stroke-width="2"/>
-  <text x="0" y="417" fill="#898981" font-family="monospace" font-size="15" letter-spacing="2">STUDENT PROJECTS · TECHNICAL LEARNING · BANGLADESH</text>
+<g transform="translate(86 100)">
+  <rect width="58" height="58" rx="9" fill="#ffffff" stroke="#5e7d64" stroke-opacity=".65"/>
+  <text x="29" y="38" fill="#294032" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700">MH</text>
+  <text x="0" y="124" fill="#55715c" font-family="monospace" font-size="16" letter-spacing="4">ENGINEERING PORTFOLIO / 2027</text>
+  <text x="0" y="220" fill="#26342b" font-family="Arial,sans-serif" font-size="55" font-weight="700" letter-spacing="-2">Md Himayet Gani</text>
+  <text x="0" y="278" fill="#425d49" font-family="Arial,sans-serif" font-size="29">Mechanical Systems</text>
+  <text x="0" y="322" fill="#56665a" font-family="Arial,sans-serif" font-size="26">Robotics · Mechatronics · Automation</text>
+  <path d="M0 370H500" stroke="#77947b" stroke-width="2"/>
+  <text x="0" y="412" fill="#647268" font-family="monospace" font-size="15" letter-spacing="2">STUDENT PROJECTS · INTERACTIVE ROBOTICS · BANGLADESH</text>
 </g>
 </svg>
