@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090a0b">
+  <meta name="theme-color" content="#f4f5f1">
   <meta name="description" content="Md Himayet Gani — engineering portfolio documenting student projects and a developing technical direction in mechanical systems, robotics, mechatronics, industrial automation, and sustainable energy.">
   <meta name="author" content="Md Himayet Gani">
   <meta name="google-site-verification" content="F4n2IU8vkfggvMuBUsMd-vdN0Txt4VFjXI0Ftc6WiWA">
@@ -42,6 +42,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
+  <script type="module" src="robot-viewer.js"></script>
   <script data-goatcounter="https://himayet-portfolio.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -91,30 +92,47 @@
           </div>
           <div class="hero-footnote"><span class="availability-dot" aria-hidden="true"></span> HSC 2027 · Science · Engineering pathway</div>
         </div>
-        <div class="hero-art" aria-label="Technical 3D gyroscope illustration for mechanical systems">
-          <div class="art-grid" aria-hidden="true"></div>
-          <div class="hero-visual-frame">
-            <div class="machine-stage" role="img" aria-label="Conceptual three-dimensional gyroscope representing mechanical engineering, robotics, and mechatronics">
-              <div class="machine-object" aria-hidden="true">
-                <div class="machine-shadow"></div>
-                <div class="machine-axis"></div>
-                <div class="machine-ring machine-ring-outer"></div>
-                <div class="machine-ring machine-ring-middle"></div>
-                <div class="machine-ring machine-ring-inner"></div>
-                <div class="machine-disc"></div>
-                <div class="machine-core"><span></span></div>
-                <i class="machine-bolt bolt-one"></i>
-                <i class="machine-bolt bolt-two"></i>
-                <i class="machine-bolt bolt-three"></i>
-                <i class="machine-bolt bolt-four"></i>
-              </div>
-              <div class="machine-coordinate machine-coordinate-top">ROTARY SYSTEM / 01</div>
-              <div class="machine-coordinate machine-coordinate-bottom">3-AXIS · CONCEPT MODEL</div>
-            </div>
-            <div class="art-label art-label-top"><span>01</span><strong>Mechanical systems</strong></div>
-            <div class="art-label art-label-bottom"><span>02</span><strong>Automation thinking</strong></div>
+        <div class="hero-art">
+          <div class="robot-heading">
+            <div><span class="robot-kicker">INTERACTIVE ENGINEERING MODEL / 01</span><h2>Six-axis robotic manipulator</h2></div>
+            <span class="robot-status"><i></i> LIVE MODEL</span>
           </div>
-          <div class="art-caption">CONCEPTUAL 3D GYROSCOPE · NOT A BUILD SPECIFICATION</div>
+          <div class="robot-widget" id="robotWidget">
+            <div class="robot-canvas-wrap">
+              <div class="robot-grid" aria-hidden="true"></div>
+              <div class="robot-hud robot-hud-top"><span>INDUSTRIAL ROBOTICS</span><span>6 DOF</span></div>
+              <canvas id="robotCanvas" aria-label="Interactive three-dimensional six-axis robotic arm. Drag to orbit, pinch or scroll to zoom, and use the joint controls below to move the arm." tabindex="0"></canvas>
+              <div class="robot-fallback" id="robotFallback">
+                <strong>Interactive model unavailable</strong>
+                <span>This 3D model needs WebGL and an internet connection to load.</span>
+              </div>
+              <div class="robot-hud robot-hud-bottom"><span>MECHANICAL LINKS / JOINTS / END EFFECTOR</span><span>MODEL 01</span></div>
+              <span class="robot-axis-label robot-axis-a">BASE ROTATION</span>
+              <span class="robot-axis-label robot-axis-b">ARTICULATED LINK</span>
+              <span class="robot-axis-label robot-axis-c">GRIPPER</span>
+            </div>
+            <div class="robot-toolbar">
+              <span class="robot-instruction"><span class="drag-icon">↔</span> Drag to rotate · Pinch to zoom · Adjust joints below</span>
+              <div class="robot-actions">
+                <button type="button" class="robot-tool" data-action="auto" aria-pressed="false" disabled>Auto rotate</button>
+                <button type="button" class="robot-tool" data-action="reset-view" disabled>Reset view</button>
+                <button type="button" class="robot-tool" data-action="reset-pose" disabled>Reset pose</button>
+              </div>
+            </div>
+            <div class="joint-console" aria-label="Robotic arm joint controls">
+              <div class="joint-console-heading"><strong>Joint control</strong><span>MOVE THE ARM</span></div>
+              <div class="joint-controls">
+                <label class="joint-control"><span>01 / Base yaw <output>0°</output></span><input type="range" min="-180" max="180" value="0" step="1" data-joint="base"></label>
+                <label class="joint-control"><span>02 / Shoulder <output>18°</output></span><input type="range" min="-65" max="75" value="18" step="1" data-joint="shoulder"></label>
+                <label class="joint-control"><span>03 / Elbow <output>48°</output></span><input type="range" min="-125" max="125" value="48" step="1" data-joint="elbow"></label>
+                <label class="joint-control"><span>04 / Wrist pitch <output>-28°</output></span><input type="range" min="-90" max="90" value="-28" step="1" data-joint="wristPitch"></label>
+                <label class="joint-control"><span>05 / Wrist yaw <output>0°</output></span><input type="range" min="-180" max="180" value="0" step="1" data-joint="wristYaw"></label>
+                <label class="joint-control"><span>06 / Wrist roll <output>0°</output></span><input type="range" min="-180" max="180" value="0" step="1" data-joint="wristRoll"></label>
+                <label class="joint-control joint-control-grip"><span>Gripper opening <output>55%</output></span><input type="range" min="0" max="100" value="55" step="1" data-joint="gripper"></label>
+              </div>
+            </div>
+            <p class="robot-caption">Conceptual interactive study model · Not a production machine or engineering specification.</p>
+          </div>
         </div>
       </div>
     </section>
