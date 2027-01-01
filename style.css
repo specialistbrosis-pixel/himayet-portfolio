@@ -625,7 +625,7 @@ html.js-ready .reveal-item.is-visible { opacity: 1; transform: none; }
   --accent-strong: #79a9fa;
   --line: rgba(155,188,255,.14);
   --line-strong: rgba(155,188,255,.30);
-  --warm: #d8a477;
+  --warm: #9bbcff;
   --shadow: 0 22px 60px rgba(0,0,0,.28);
 }
 body {
@@ -743,7 +743,7 @@ body {
 .art-label { border-color: rgba(155,188,255,.22); background: rgba(11,17,28,.94); }
 .portfolio-strip { border-color: var(--line-strong); background: #101827; }
 .projects-section,.experience-section { background: #101827; }
-.approach-section,.learning-section { background: #0e1726; }
+.approach-section,.learning-section { background: #101827; }
 .about-note,.project-card,.approach-card,.interest-card,.experience-card {
   background: #151f30;
   border-color: var(--line);
